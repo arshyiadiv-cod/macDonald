@@ -1,0 +1,282 @@
+.page {
+  padding: 18px 0;
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+
+.panel {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(4px);
+}
+.panel--summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.summaryRows {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 2px;
+  color: #e9ffff;
+}
+
+.rowLabel {
+  opacity: 0.95;
+}
+
+.rowValue {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.couponBox {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.couponBtn {
+  height: 42px;
+  border: 0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.couponBtn:hover {
+  filter: brightness(1.05);
+}
+
+.couponBtn.isApplied {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.couponInput {
+  height: 42px;
+  border-radius: 10px;
+  border: 0;
+  padding: 0 12px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1b3a3a;
+  font-weight: 600;
+}
+
+.couponInput:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.couponMsg {
+  color: #eaffff;
+  background: rgba(0, 0, 0, 0.16);
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.payableBox {
+  margin-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 12px;
+  border-radius: 12px;
+  background: rgba(255, 230, 0, 0.85);
+  color: #143636;
+  font-weight: 800;
+}
+
+.payableLabel {
+  opacity: 0.9;
+}
+
+.payableAmount {
+  white-space: nowrap;
+}
+
+.orderBtn {
+  height: 50px;
+  border-radius: 12px;
+  border: 0;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.24);
+  color: #eaffff;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.orderBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.panel--menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menuHeader {
+  text-align: center;
+  color: #eaffff;
+  font-weight: 900;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.menuList {
+  height: 470px;
+  overflow: auto;
+  padding: 8px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+
+.menuList::-webkit-scrollbar {
+  width: 10px;
+}
+.menuList::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 10px;
+}
+.menuList::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+}
+
+
+.card {
+  border-radius: 14px;
+  padding: 12px;
+  background: rgba(220, 245, 255, 0.92);
+  color: #143636;
+  display: grid;
+  grid-template-columns: 1fr 86px;
+  gap: 10px;
+  align-items: center;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cardTitle {
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.cardUnitPrice {
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+.cardBottom {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cardLineTotal {
+  font-weight: 800;
+  opacity: 0.95;
+  white-space: nowrap;
+}
+
+.qty {
+  display: grid;
+  grid-template-columns: 34px 34px 34px;
+  gap: 6px;
+  align-items: center;
+}
+
+.qtyBtn {
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  background: rgba(10, 143, 143, 0.92);
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.qtyBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.qtyNum {
+  height: 32px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+}
+
+.thumb {
+  width: 86px;
+  height: 86px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.75);
+  display: grid;
+  place-items: center;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+.thumbEmoji {
+  font-size: 40px;
+}
+
+.emptyHint {
+  text-align: center;
+  color: #eaffff;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+
+@media (max-width: 980px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .menuList {
+    height: 420px;
+    grid-template-columns: 1fr;
+  }
+}
